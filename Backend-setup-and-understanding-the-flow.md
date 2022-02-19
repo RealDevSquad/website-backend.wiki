@@ -5,7 +5,7 @@ There are 2 videos which will help you with the setup:
 
 - Part 1:
   - In this video we setup GitHub OAuth and we'll download the `.json` file from firestore.
-  - Please watch this video only till we download the `.json` file from firestore -- timestamp: 5:57, rest of the video is not relevant as per new changes.
+  - Please watch this video only till we download the `.json` file from firestore -- timestamp: 5:57, rest of the video is not relevant as per new changes. 
   - Link: https://youtu.be/haqPaPRrhPU
 
 - Part 2:
